@@ -24,14 +24,14 @@ After weighing, remove the flask from the pan. Pull out the stopper and insert a
 ### CALCULATIONS
 **a. Flask Volume**  
      1. Subtract the two weights (c minus b from part 2) giving the weight of the water.  
-     2. Using the temperature, determine the correction factor interpolating to the nearest tenth of a degree.
+     2. Using the temperature, determine the correction factor interpolating to the nearest tenth of a degree.  
 
-[oxygen_flask_calibration_procedure.pdf](https://github.com/user-attachments/files/20016255/oxygen_flask_calibration_procedure.pdf)
+[Oxygen Flask Calibration Procedure](files/oxygen_flask_calibration_procedure.pdf)  
 
 # Oxygen Flask Numbers and Volumes
 
-These documents must be in text file format to be read by the oxygen titration program.
+These documents must be in text file format to be read by the oxygen titration program.  
 
-[AOML_green_crate_flask_bottle_number_updated_2025.txt](https://github.com/user-attachments/files/20015856/AOML_green_crate_flask_bottle_number_updated_2025.txt)
+[Green Crate Flask Numbers and Volumes](files/AOML_green_crate_flask_bottle_number_updated_2025.txt)   
 
-[AOML_red_crate_flask_bottle_number_updated_2025.txt](https://github.com/user-attachments/files/20015857/AOML_red_crate_flask_bottle_number_updated_2025.txt)
+[Red Crate Flask Numbers and Volumes](files/AOML_red_crate_flask_bottle_number_updated_2025.txt)  
