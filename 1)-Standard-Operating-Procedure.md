@@ -39,4 +39,37 @@ Pickling reagent rack should be mounted near where sampling will take place. Whe
 10. Prevent air from entering the flask by adding water to the neck of the flask to create a water tight seal. Bubbles may form in flask, ruining the sample if this step is skipped. 
 11. Optional: to ensure all the oxygen has reacted with the reagents, it is recommended that the flasks are shaken again ~30 min later. Create water tight seal around the neck of the flask again. 
 12. Store the flasks in their designated covered crate long enough for the precipitate to lower to the bottom third of the flask. Samples can be stored for many days before analyzing if water tight seal is present. 
-
+#Titration
+### Reagent blank determination - Carpenter (1965) method.
+Blanks should be performed at minimum at the beginning of the cruise, if any instrumentation is changed, and if a different batch of reagents is used. Blanks can optionally be performed before the first sample is analyzed, at the beginning of each day, at the same temperature as samples are analyzed, and at the end of the cruise. Designate flasks and magnetic stir bars that will only be used for standards and blanks. Rinse these flasks and stir bars multiple times with tap water then deionized water to ensure any residual Mn ions are removed. Wear goggles and gloves if possible. 
+1. Fill a standard flask approximately half full with DIW. Add a stir bar and place on stirrer. 
+2. Slowly and carefully add 1 mL of H2SO4 solution. Rinse the neck of the flask with DIW and mix. 
+     a. Remember: Ensure no bubbles in the tip of the dispenser. Do not place sample flask under dispenser until the barrel has been drawn up. Dispensers often discharge a small amount of reagent when lifting the barrel. This will be true anytime you use a dispenser. 
+3. Slowly and carefully add 1 mL of NaI/NaOH solution. Rinse the neck of the flask with DIW and mix. 
+4. Slowly and carefully add 1 mL of MnCl2 solution. Rinse the neck of the flask with DIW and mix.
+     a. If precipitate forms, this indicates that the standard has been contaminated. 
+     b. Solution should be clear like water. 
+5. Slowly and carefully add 1 mL of KIO3 solution. Rinse the neck of the flask with DIW and mix.
+6. Fill flask up to neck with DIW. 
+7. Position flask and detector so that the electrodes are aligned, separate, and fully immersed, the glass body of the detector is not submerged, bubbles are not created, and a vortex does not form. 
+     a. This can be done by changing the speed of the stirrer and the height of the detector.
+8. Titrate the blank.
+     a. Piston zero marks match.
+     b. Speed = 0.4 - 0.8 (at discretion of analyst).
+     c. Click blank.
+     d. Record endpoint.
+     e. Click reset&save with the electrodes outside the flask.
+     f. If the burette is not reset, the plunger may exceed its capacity and cause the glass tip to burst. 
+          i. Allow the fill cycle to complete until you hear a beep.
+9. Slowly and carefully add 1 mL of KIO3 solution to the same flask.
+10. Titrate a second time.
+     a. Piston zero marks match.
+     b. Speed = 0.4 - 0.8 (at discretion of analyst).
+     c. Click blank.
+     d. Record endpoint.
+     e. Click reset&save with the electrodes outside the flask.
+     f. If the burette is not reset, the plunger may exceed its capacity and cause the glass tip to burst. 
+          i. Allow the fill cycle to complete until you hear a beep.
+11. The endpoint values will probably be around 60s or 70s. The difference of the replicates should be <2 µL. Enter the difference in the Blk, µL field. 
+     a. If large variability in blank endpoints, check equipment. 
+12. Rinse flask and stir bar multiple times with tap water then DIW. 
