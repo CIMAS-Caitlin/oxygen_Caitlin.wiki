@@ -15,7 +15,28 @@ Pickling reagent rack should be mounted near where sampling will take place. Whe
 ### B. Procedure:
 1. Ensure flask and stopper (joined by rubber leash) are a pair (volume of flasks will be inaccurate if flasks and stoppers are mixed). 
 
-     a. The volume of these flasks is carefully calibrated. Recalibration is necessary if a flask or stopper is broken/misplaced (refer to flask volume                    calibration procedure). 
+     a. The volume of these flasks is carefully calibrated. Recalibration is necessary if a flask or stopper is broken/misplaced (refer to flask volume calibration procedure). 
 2. Note flask-niskin pairs. 
-3. 
+3. Connect sampling "noodle" to the nipple of the petcock on the Niskin. Push in nipple. If water comes out of "noodle" when you push it, the bottle is considered leaking and the sample could be contaminated. Turn grey knob at top of Niskin to start the flow of water. 
+4. Push bubbles out of “noodle” by squeezing tubing. Deeper Niskin samples will have more bubbles form in “noodle”.
+5. Rinse flask. Fill flask while tapping “noodle” on bottom of flask and moving the tube in a circular motion up the flask’s inner walls to dislodge any bubbles. Repeat 3 times. 
+
+     a. Break surface tension of new oxygen sample flasks by shaking a ½ full flask. This will reduce formation of bubbles. Rinse flask to ensure no oxygen saturated water remains in flask. 
+6. Fill sample flask with water sample. Allow flask to overflow three full volumes. Note the draw temperature using a digital temperature meter inserted into flask. Pinch “noodle” to stop flow of water. Remove “noodle” (at an angle). Final sample should be filled all the way to the top. Do not insert stopper into flask. Stop the flow of water from Niskin. 
+
+     a. Draw temperature is used to compute seawater density at time of sampling. The density is used to convert oxygen concentration from umol/L to umol/kg. Knowing the temperature is also used to indicate if the Niskin bottle closed at the correct depth. 
+7. As soon as possible (to avoid sample from oxygenating), slowly and not forcefully add the pickling reagents (in order): 1 mL of MnCl2 and 1 mL of NaI/NaOH.
+
+     a. Ensure no bubbles in the tip of the dispenser. 
+
+     b. Do not place sample flask under dispenser until the barrel has been drawn up. Dispensers often discharge a small amount of reagent when lifting the barrel.
+
+     c. Fully immerse the tip of the dispenser into the sample flask to limit the amount of mixing in the flared neck of the flask (avoid reagent being lost when flask stopper is inserted).
+8. Stopper the flask, ensuring no air bubbles have been trapped in sample.
+
+     a. When stopper is inserted, 2 mL of sample will be lost to the volume of reagents added. This is reflected in the calculations. 
+9. Shake vigorously. Secure the stopper with your thumb and invert the flask using a “snapping of the wrist” motion. Agitating the flask this way is necessary in order to properly mix the reagents. Invert ~20 times. A milky yellow brown precipitate should form homogeneously throughout the sample.
+10. Prevent air from entering the flask by adding water to the neck of the flask to create a water tight seal. Bubbles may form in flask, ruining the sample if this step is skipped. 
+11. Optional: to ensure all the oxygen has reacted with the reagents, it is recommended that the flasks are shaken again ~30 min later. Create water tight seal around the neck of the flask again. 
+12. Store the flasks in their designated covered crate long enough for the precipitate to lower to the bottom third of the flask. Samples can be stored for many days before analyzing if water tight seal is present. 
 
