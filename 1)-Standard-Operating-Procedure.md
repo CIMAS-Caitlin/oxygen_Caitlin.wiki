@@ -53,7 +53,7 @@ Blanks should be performed at minimum at the beginning of the cruise, if any ins
      a. If precipitate forms, this indicates that the standard has been contaminated. 
 
      b. Solution should be clear like water. 
-5. Slowly and carefully add 1 mL of KIO3 solution. Rinse the neck of the flask with DIW and mix.
+5. Slowly and carefully add **1 mL** of KIO3 solution. Rinse the neck of the flask with DIW and mix.
 6. Fill flask up to neck with DIW. 
 7. Position flask and detector so that the electrodes are aligned, separate, and fully immersed, the glass body of the detector is not submerged, bubbles are not created, and a vortex does not form. 
 
@@ -68,10 +68,10 @@ Blanks should be performed at minimum at the beginning of the cruise, if any ins
 
      d. Record endpoint.
 
-     e. Click reset&save with the electrodes outside the flask. Allow the fill cycle to complete until you hear a beep. 
+     e. Click reset&save with the electrodes **outside** the flask. Allow the fill cycle to complete until you hear a beep. 
 
      f. If the burette is not reset, the plunger may exceed its capacity and cause the glass tip to burst. 
-9. Slowly and carefully add 1 mL of KIO3 solution to the same flask.
+9. Slowly and carefully add **1 mL** of KIO3 solution to the same flask.
 10. Titrate a second time.
 
      a. Piston zero marks match.
@@ -85,7 +85,67 @@ Blanks should be performed at minimum at the beginning of the cruise, if any ins
      e. Click reset&save with the electrodes outside the flask. Allow the fill cycle to complete until you hear a beep.
 
      f. If the burette is not reset, the plunger may exceed its capacity and cause the glass tip to burst. 
-11. The endpoint values will probably be around 60s or 70s. The difference of the replicates should be <2 µL. Enter the difference in the Blk, µL field.
+11. The endpoint values will probably be around 60s or 70s. The difference of the replicates should be <2 µL. **Enter the difference in the Blk, µL field.**
  
      a. If large variability in blank endpoints, check equipment. 
 12. Rinse flask and stir bar multiple times with tap water then DIW. 
+### Standardization of thiosulfate - Carpenter (1965) method. 
+Standardization should be performed at minimum at the beginning of the cruise, when the titrant bottle is refilled, if any instrumentation is changed, and if titrant has been sitting unused for several days. Standards can optionally be performed before the first sample is analyzed, at the beginning of each day, and at the same temperature as samples are analyzed. Standard value should be ~700 µL if thiosulfate is 0.14 M, but will likely vary amongst different batches. When changing the titrant to a new solution of thiosulfate, rinse the bottle a few times with small amounts of the new batch. Note the normality of each batch. Designate flasks and magnetic stir bars that will only be used for standards and blanks. Rinse these flasks and stir bars multiple times with tap water then deionized water to ensure any residual Mn ions are removed. Wear goggles and gloves if possible.
+1. Fill a standard flask approximately half full with DIW. Add a stir bar and place on stirrer. 
+2. Slowly and carefully add 1 mL of H2SO4 solution. Rinse the neck of the flask with DIW and mix. 
+3. Slowly and carefully add 1 mL of NaI/NaOH solution. Rinse the neck of the flask with DIW and mix. 
+4. Slowly and carefully add 1 mL of MnCl2 solution. Rinse the neck of the flask with DIW and mix.
+
+     a. If precipitate forms, this indicates that the standard has been contaminated. 
+
+     b. Solution should be clear like water. 
+5. Slowly and carefully add **10 mL** of KIO3 solution. It is of utmost importance that the KIO3 is dispensed accurately and consistently. Rinse the neck of the flask with DIW and mix.
+
+     a. Solution should be yellowish.
+6. Fill flask up to neck with DIW. 
+7. Position flask and detector so that the electrodes are aligned, separate, and fully immersed, the glass body of the detector is not submerged, bubbles are not created, and a vortex does not form.
+ 
+     a. This can be done by changing the speed of the stirrer and the height of the detector.
+8. Titrate the standard.
+
+     a. Piston zero marks match.
+
+     b. Speed = 0.4 - 0.8 (at discretion of analyst)
+
+     c. Click sample.
+
+     d. Record endpoint.
+
+     e. Click reset&save with the electrodes **still in the flask.** Allow the fill cycle to complete until you hear a beep.
+
+     f. If the burette is not reset, the plunger may exceed its capacity and cause the glass tip to burst. 
+9. Repeat this process for at least 3 replicates with endpoints within ±0.3% of each other (±1-2 µL). Average the replicates and calculate the standard deviation (<1 is acceptable but aim for <0.5). **Enter the average in the STD field (bottom left of the program).**
+
+     a. If large variability in standard endpoints, check equipment. 
+10. Rinse flask and stir bar multiple times with tap water then DIW
+### Samples 
+It is recommended to not solely depend on a computer file for data recording. Record data by hand on a log sheet as well. On the main and configuration tab, set the fields to their appropriate readings for each individual sample (refer to Oxygen Titration Program Tabs’ Breakdown). STD and Blk, µL should already be set. 
+1. Dump water from neck flask and remove excess with a Kimwipe.
+2. Remove the stopper and add a stir bar.
+3. Add 1 mL of H2SO4 and mix, allowing all the precipitate to dissolve.
+ 
+     a. Solution should be a clear medium to dark straw yellow color.
+
+     b. If all precipitate doesn’t dissolve, add another 1 mL of H2SO4. 
+
+     c. Position flask and detector so that the electrodes are aligned, separate, and fully immersed, the glass body of the detector is not submerged, bubbles are not created, and a vortex does not form. 
+4. Titrate the sample. 
+
+     a. Piston zero marks match.
+
+     b. Click sample (sample will eventually turn clear). 
+
+     c. Record endpoint, O2 µM.l, and O2.µM.kg.
+
+     d. Click reset&save with the electrodes still in the flask or collected in an excess flask/beaker. If excess is collected in a separate flask/beaker, you can ensure there are no air bubbles or blockages by watching the rest&save. 
+
+     e. Place electrodes in electrode wash bottle holder.
+
+     f. Clean electrodes and “noodle” with Kimwipe before placing in next sample. Be careful with the electrodes. 
+5. Rinse flask and stir bar with tap water.
+
