@@ -177,7 +177,7 @@ It is recommended to not solely depend on a computer file for data recording. Re
      * Update volume.
      * Save. 
      * Got to titrator program – connect – double check that the update is seen.
-### Titrator apparatus 
+### Titration apparatus 
 * Flush the burette with distilled water before storing.
 * Sometimes the electronics box needs to be reset:
      * Turn box off.
