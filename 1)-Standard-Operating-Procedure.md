@@ -148,4 +148,9 @@ It is recommended to not solely depend on a computer file for data recording. Re
 
      f. Clean electrodes and “noodle” with Kimwipe before placing in next sample. Be careful with the electrodes. 
 5. Rinse flask and stir bar with tap water.
+# Notes
+### Broad
+* Dissolved oxygen refers to the amount of oxygen gas present in water, while discrete oxygen refers to the measurement of dissolved oxygen at specific points in time or locations.
+* Reason for samples: hysteresis correction for the seabird sensors (CTD calibration).
+     * Pressure causes more of an offset after 1000m.
 
