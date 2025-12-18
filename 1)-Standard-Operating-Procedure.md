@@ -149,11 +149,11 @@ It is recommended to not solely depend on a computer file for data recording. Re
      f. Clean electrodes and “noodle” with Kimwipe before placing in next sample. Be careful with the electrodes. 
 5. Rinse flask and stir bar with tap water.
 # Notes
-### Broad
+### A. Broad
 * Dissolved oxygen refers to the amount of oxygen gas present in water, while discrete oxygen refers to the measurement of dissolved oxygen at specific points in time or locations.
 * Reason for samples: hysteresis correction for the seabird sensors (CTD calibration).
      * Pressure causes more of an offset after 1000m.
-### Titration program
+### B. Titration program
 * Darker samples = more precipitate = more oxygen = more titrant = higher slope. 
      * If sample needs more titrant, set a higher slope.
      * Needs at least 10 point to create a good plot.
@@ -177,7 +177,7 @@ It is recommended to not solely depend on a computer file for data recording. Re
      * Update volume.
      * Save. 
      * Got to titrator program – connect – double check that the update is seen.
-### Titration apparatus 
+### C. Titration apparatus 
 * Flush the burette with distilled water before storing.
 * Sometimes the electronics box needs to be reset:
      * Turn box off.
