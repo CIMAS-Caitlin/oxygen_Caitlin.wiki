@@ -153,4 +153,37 @@ It is recommended to not solely depend on a computer file for data recording. Re
 * Dissolved oxygen refers to the amount of oxygen gas present in water, while discrete oxygen refers to the measurement of dissolved oxygen at specific points in time or locations.
 * Reason for samples: hysteresis correction for the seabird sensors (CTD calibration).
      * Pressure causes more of an offset after 1000m.
-
+### Titration program
+* Darker samples = more precipitate = more oxygen = more titrant = higher slope. 
+     * If sample needs more titrant, set a higher slope.
+     * Needs at least 10 point to create a good plot.
+          * If too few points, set a lower slope.
+     * System times out at 30 points and won’t find an endpoint if slope is set too low.
+          * Set a higher slope. 
+* This is an example of a good plot:
+     * The red line should be as horizontal as possible, meaning that the solution’s conductivity is not changing anymore. That’s a clear signal that the endpoint was passed after a sharp change in the conductivity. 
+     * This is a helpful visualization but not something to live by. The software plots don’t always look “good” but may look “good” if plotted using another program. 
+* Based on the flask size and thiosulfate concentration, the program uses a slope factor to anticipate the endpoint.
+* Number explanations on program as titration occurs:
+     1) That thio is being dispensed every 8 seconds.
+     2) Amount of titrant being dispensed (µL).
+     3) Current of the sample (microamps).
+          * Current is directly correlated to amount of oxygen in sample still so when current goes down to zero, no oxygen remains in the sample and we know much titrant it took to remove the oxygen in a known volume of the sample.
+     4) Number of steps in titration.
+     5) Once the software detects <0.5 amperage, it will go 9 more steps.
+* If flask volume file needs to be updated:
+     * Titrator program – disconnect.
+     * Go to volume file.
+     * Update volume.
+     * Save. 
+     * Got to titrator program – connect – double check that the update is seen.
+### Titrator apparatus 
+* Flush the burette with distilled water before storing.
+* Sometimes the electronics box needs to be reset:
+     * Turn box off.
+     * Turn stepper motor off.
+     * Turn box on.
+     * Twist stepper motor to zero by hand.
+     * Turn stepper motor on.
+     * Reset and save.
+     *Configuration and reset stepper motor values, slope, wait, and speed.
