@@ -41,7 +41,7 @@ Pickling reagent rack should be mounted near where sampling will take place. Whe
 12. Store the flasks in their designated covered crate long enough for the precipitate to lower to the bottom third of the flask. Samples can be stored for many days before analyzing if water tight seal is present. 
 
 # Titration
-### Reagent blank determination - Carpenter (1965) method.
+### A. Reagent blank determination - Carpenter (1965) method.
 Blanks should be performed at minimum at the beginning of the cruise, if any instrumentation is changed, and if a different batch of reagents is used. Blanks can optionally be performed before the first sample is analyzed, at the beginning of each day, at the same temperature as samples are analyzed, and at the end of the cruise. Designate flasks and magnetic stir bars that will only be used for standards and blanks. Rinse these flasks and stir bars multiple times with tap water then deionized water to ensure any residual Mn ions are removed. Wear goggles and gloves if possible. 
 1. Fill a standard flask approximately half full with DIW. Add a stir bar and place on stirrer. 
 2. Slowly and carefully add 1 mL of H2SO4 solution. Rinse the neck of the flask with DIW and mix. 
@@ -89,7 +89,7 @@ Blanks should be performed at minimum at the beginning of the cruise, if any ins
  
      a. If large variability in blank endpoints, check equipment. 
 12. Rinse flask and stir bar multiple times with tap water then DIW. 
-### Standardization of thiosulfate - Carpenter (1965) method. 
+### B. Standardization of thiosulfate - Carpenter (1965) method. 
 Standardization should be performed at minimum at the beginning of the cruise, when the titrant bottle is refilled, if any instrumentation is changed, and if titrant has been sitting unused for several days. Standards can optionally be performed before the first sample is analyzed, at the beginning of each day, and at the same temperature as samples are analyzed. Standard value should be ~700 µL if thiosulfate is 0.14 M, but will likely vary amongst different batches. When changing the titrant to a new solution of thiosulfate, rinse the bottle a few times with small amounts of the new batch. Note the normality of each batch. Designate flasks and magnetic stir bars that will only be used for standards and blanks. Rinse these flasks and stir bars multiple times with tap water then deionized water to ensure any residual Mn ions are removed. Wear goggles and gloves if possible.
 1. Fill a standard flask approximately half full with DIW. Add a stir bar and place on stirrer. 
 2. Slowly and carefully add 1 mL of H2SO4 solution. Rinse the neck of the flask with DIW and mix. 
@@ -123,7 +123,7 @@ Standardization should be performed at minimum at the beginning of the cruise, w
 
      a. If large variability in standard endpoints, check equipment. 
 10. Rinse flask and stir bar multiple times with tap water then DIW
-### Samples 
+### C. Samples 
 It is recommended to not solely depend on a computer file for data recording. Record data by hand on a log sheet as well. On the main and configuration tab, set the fields to their appropriate readings for each individual sample (refer to Oxygen Titration Program Tabs’ Breakdown). STD and Blk, µL should already be set. 
 1. Dump water from neck flask and remove excess with a Kimwipe.
 2. Remove the stopper and add a stir bar.
