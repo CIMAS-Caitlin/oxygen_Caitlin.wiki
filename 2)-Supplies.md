@@ -26,3 +26,18 @@
 | Pens + Pencils + Sharpies | `General Supplies` |  |
 | Wypall (large) | `General Supplies` |  |
 | Styrofoam | `General Supplies` |  |
+| Stir bars (1 in) | `Lab Supplies` | 25 mm Teflon-coated |
+| Volumetric flask (500 mL) | `Lab Supplies` |  |
+| Funnel | `Lab Supplies` |  |
+| Scintillation vial for electrode | `Lab Supplies` |  |
+| Carboy w/ spigot + Nozzle | `Lab Supplies` |  |
+| Spill kit | `Lab Supplies` |  |
+| Calibrex 520 Dispenser (10 mL, calibrated) | `Lab Supplies` | one dispenser for the standard; repeatable and accurate to ±0.002-0.005 mL |
+| Calibrex 520 Dispenser (1-5 mL, calibrated) | `Lab Supplies` | three dispensers for Reagent #1 - MnCl2, Reagent #2 - NaI/NaOH, and Reagent #3 - Sulfuric Acid; repeatable and accurate to ±0.02 mL |
+| Amber bottle (500 mL) | `Lab Supplies` | for the standard, Reagent #1, 2, 3, and thiosulfate; prevents light from effecting the solutions; square bottles are easier to handle |
+| Standard flask | `Lab Supplies` | 125 mL nominal volume Pyrex "Iodine titration" flasks with flared necks and ground glass stoppers |
+| Lab notebook | `Lab Supplies` |  |
+| Gloves | `Lab Supplies` |  |
+| Parafilm | `Lab Supplies` |  |
+| Kimwipes | `Lab Supplies` |  |
+| Stir Bar (1 in) | `Lab Supplies` |  |
