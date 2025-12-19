@@ -57,3 +57,5 @@
 | Nitric acid | `Chemicals` |  |
 | Potassium iodate | `Chemicals` |  |
 | Deionized water | `Chemicals` |  |
+
+[Supplies](https://github.com/CIMAS-Caitlin/oxygen_Caitlin/blob/master/files/supplies.xlsx) 
