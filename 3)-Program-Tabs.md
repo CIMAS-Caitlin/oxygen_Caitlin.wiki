@@ -29,3 +29,15 @@
 | Vbot.ts |Volume of flask at draw temperature | calculated by program; oxygen flask volume at draw temperature; 0.000001 is the thermal expansion of Pyrex glass | mL | (VBot)*(1 + 0.00001((Draw T) - 20)) |
 | O2.uM.l | Oxygen | calculated by program; Oxygen; 1000000000 is conversion from M to uM; 0.00000025 stiochiometry (4 to 1 ratio); 0.000000076 is taking into account the oxygen reagents | uM/L | 1000000000*(0.00000025*(((EP) – (Blk))*(M.Thio.tL)) - 0.000000076)/((Vbot.ts) – (Vreg)) |
 | O2.uM.kg | Oxygen | calculated by program; Oxygen | uM/kg | (O2.uM.l)/(SW rho) |
+
+## Configuration Tab
+| Abbreviation | Detailed Description | Unit |
+| ---- | -------------- | ----- | 
+| uLperst | microliter of titrant dispensed from burette per step; comes from burette calibration | uL | 
+| uLoffset | microliter of titrant microliter; comes from burette calibration; is zero for all burettes moving forward | uL | 
+| slope | determines how much titrant to add; depends on the concentration of the thiosulfate and the volume of the bottle; refer to pg. 14 of Oxygen Autotitrator Manual; normally 3.0 or 4.0 | uL/uA | 
+| speed | 0.4 - 0.8 at the discretion of analyst; each time the titrator computes how much titrant to add to reach the end point and then adds 60% of that to ensure that it approaches the endpoint quickly but does not overshoot it; refer to pg. 14 of Oxygen Autotitrator Manual | unitless number between 0 and 1 | 
+| wait | amount of time between additions of thiosulfate dispensed (800 milliseconds = 0.8 seconds) | ms | 
+| Date | date sample was run | mm/dd/yy | 
+| Time | time sample was run |  | 
+| Configure serial port | need a valid serial port; standard communication parameter to communicate with box; serial port, baud rate, data bits, partiy, stop bits, flow control |  | 
