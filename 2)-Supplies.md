@@ -40,4 +40,20 @@
 | Gloves | `Lab Supplies` |  |
 | Parafilm | `Lab Supplies` |  |
 | Kimwipes | `Lab Supplies` |  |
-| Stir Bar (1 in) | `Lab Supplies` |  |
+| Thermometer + Thermistor probe | `Sampling Supplies` | measure temperature to 0.1 degrees Celsius; for draw temp and thiosulfate temp |
+| Thermometer hanger | `Sampling Supplies` |  |
+| 9V batteries | `Sampling Supplies` |  |
+| Reagent sampling stand | `Sampling Supplies` |  |
+| Reagent caddy | `Sampling Supplies` |  |
+| Drip tray | `Sampling Supplies` |  |
+| Niskin sampling tubing | `Sampling Supplies` | "noodle"; thin walled Tygon tubing; long enough to extend from the petcock of the Niskin to the bottom of the sample flask |
+| Flasks (calibrated) + Crates | `Sampling Supplies` | 125 mL nominal volume Pyrex "Iodine titration" flasks with flared necks and ground glass stoppers; numbered and rubber leashed |
+| Spare flasks (calibrated) | `Sampling Supplies` | 125 mL nominal volume Pyrex "Iodine titration" flasks with flared necks and ground glass stoppers; numbered and rubber leashed |
+| Squeeze bottle | `Sampling Supplies` | one in lab with DIW; one in each crate with tap water |
+| Sodium thiosulfate (pre-weighed vials) | `Chemicals` |  |
+| Manganese (II) chloride | `Chemicals` |  |
+| Sodium iodide/Sodium hydroxide | `Chemicals` |  |
+| Sulfuric acid | `Chemicals` |  |
+| Nitric acid | `Chemicals` |  |
+| Potassium iodate | `Chemicals` |  |
+| Deionized water | `Chemicals` |  |
