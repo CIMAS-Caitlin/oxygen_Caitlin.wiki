@@ -41,3 +41,5 @@
 | Date | date sample was run | mm/dd/yy | 
 | Time | time sample was run |  | 
 | Configure serial port | need a valid serial port; standard communication parameter to communicate with box; serial port, baud rate, data bits, partiy, stop bits, flow control |  | 
+
+[Program Tabs' Breakdown](https://github.com/CIMAS-Caitlin/oxygen_Caitlin/blob/master/files/Oxygen_titration_program_tabs_breakdown_GitHub.xlsx) 
