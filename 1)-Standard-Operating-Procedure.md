@@ -186,9 +186,7 @@ It is recommended to not solely depend on a computer file for data recording. Re
      * Twist stepper motor to zero by hand.
      * Turn stepper motor on.
      * Reset and save.
-     *Configuration and reset stepper motor values, slope, wait, and speed.
-
-[Standard Operating Procedure](files/Standard_Operating_Procedure.pdf)  
+     *Configuration and reset stepper motor values, slope, wait, and speed. 
 
 [Standard Operating Procedure](https://github.com/CIMAS-Caitlin/oxygen_Caitlin/blob/master/files/Standard_Operating_Procedure.pdf) 
 
