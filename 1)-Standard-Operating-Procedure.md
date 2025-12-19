@@ -189,3 +189,6 @@ It is recommended to not solely depend on a computer file for data recording. Re
      *Configuration and reset stepper motor values, slope, wait, and speed.
 
 [Standard Operating Procedure](files/Standard_Operating_Procedure.pdf)  
+
+[Standard Operating Procedure](https://github.com/CIMAS-Caitlin/oxygen_Caitlin/blob/master/files/Standard_Operating_Procedure.pdf) 
+
