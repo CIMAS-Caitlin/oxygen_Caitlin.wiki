@@ -48,4 +48,7 @@ buoyancy correction = 1.00105
 
 These documents must be in text file format to be read by the oxygen titration program.  
 
+[Green Crate Flask Numbers and Volumes](files/AOML_green_crate_flask_numbers_volumes.txt)   
+
+[Red Crate Flask Numbers and Volumes](files/AOML_red_crate_flask_numbers_volumes.txt)
 
