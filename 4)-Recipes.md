@@ -16,6 +16,15 @@
 * Mettler Toledo 3100 g scale (manganous chloride, sodium iodide, sodium hydroxide)
 * Mettler Toledo 120 g analytical balance (thio)
 
+| Chemical | Name | Chemical Formula | CAS | Amount | Link |
+| --- | --- | --- | --- | --- | --- |
+| Manganous chloride | Manganese Chloride Tetrahydrate (Crystalline/Certified ACS), Fisher Chemical | Cl2H8MnO4 | 13446-34-9 | 500 g | https://www.fishersci.com/shop/products/manganese-chloride-tetrahydrate-crystalline-certified-acs-fisher-chemical-2/M87500 |
+| Sodium iodide | Sodium Iodide (Crystalline/Certified), Fisher Chemicals | NaI | 7681-82-5 | 500 g | https://www.fishersci.com/shop/products/sodium-iodide-crystalline-certified-fisher-chemical-2/S324500#?keyword=sodium%20iodide%207681-82-5 |
+| Sodium hydroxide | Sodium Hydroxide (Pellets/Certified ACS), Fisher Chemical | NaOH | 1310-73-2, 497-19-8 | 500 g | https://www.fishersci.com/shop/products/sodium-hydroxide-pellets-certified-acs-fisher-chemical-7/S3181#?keyword=1310-73-2%20sodium%20hydroxide%20certified%20acs%20pellets |
+| Sulfuric acid | Sulfuric acid (ACS Grade), Fisher Chemical | H2SO4 | 7664-93-9 | 500 mL | https://www.fishersci.com/shop/products/sulfuric-acid-certified-acs-plus-fisher-chemical-11/A300500#?keyword=7664-93-9%20242206 |
+| Sodium thiosulfate | Sodium thiosulfate pentahydrate, 99+%, ACS reagent OR Sodium Thiosulfate Pentahydrate (Crystalline/Certified ACS), Fisher Chemical | H10Na2O8S2 | 10102-17-7 | 500 g | https://www.fishersci.com/shop/products/sodium-thiosulfate-pentahydrate-99-5-acs-reagent-thermo-scientific/AC424460051#?keyword=10102-17-7%20sodium%20thiosulfate%20pentahydrate https://www.fishersci.com/us/en/catalog/search/products?keyword=10102-17-7+sodium+thiosulfate+pentahydrate |
+| Potassium iodate | Iodate Standards | KIO3 | NA | 100 mL | https://osil.com/product/iodate-standards/ |
+
 ## A. _Manganous chloride (3M)_ (stable indefinitely when filtered and stored in sealed amber glass):
 Measure 600 g of MnCl2.4H20 in a beaker. In a 2 L beaker, slowly add the MnCl2.4H2O to 500 – 700 mL of DIW (if making a batch of 2 L, then use a little over 1 L of DIW to dissolve 1200 g of MnCl2). Using a large metal scoop, put large scoops in at a time and let dissolve. Using a stir bar and stir plate, allow solution to become homogeneous. Rinse beaker with DIW to get all remaining chemical out of beaker and into solution (repeat 3 times). A foam hat will probably foam on top. The solution is endothermic. Transfer solution into 1 L volumetric flask. Rinse beaker with DIW three times to ensure no solution remains in beaker. After it reaches ambient temperature, bring to volume of 1L with DIW and stir. Using a course glass fiber filter to filter the solution, remove particulate material.
 ## B. _Sodium iodide (4 M)/Sodium hydroxide (8 M)_ (stable indefinitely when filtered and stored in sealed amber glass):
