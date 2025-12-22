@@ -9,7 +9,7 @@ Wash each flask and stopper thoroughly inside and outside with tap water x3 and 
 * Ensure balance is on and stable. 
      * The balance will need to have a range up to 300 grams and weigh to the thousandths place (1 milligram). 
      * Ideally, each flask can be known to ±0.003 mL. 
-     * Use the METTLER TOLEDO CO2 lab’s analytical balance. 
+     * Use a METTLER TOLEDO analytical balance. 
 
 ### B. Dry weighing (g)
 * While wearing gloves, place the flask with its stopper on onto the weigh pan and weigh. Allow the scale to stabilize and record the weight. 
