@@ -22,6 +22,8 @@
 * Disconnect.
 * Unplug everything.
 
+[Testing Titrators](https://github.com/CIMAS-Caitlin/oxygen_Caitlin/blob/master/files/Testing_titrators.pdf) 
+
 # AOML Amperometric Titration Unit Checklist 
 | Titrator Box Number | Firmware Version |
 | --- | --- |
@@ -67,3 +69,5 @@
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
+
+[Titration Unit Testing Checklist](https://github.com/CIMAS-Caitlin/oxygen_Caitlin/blob/master/files/Titration_Unit_Testing_Checklist.xlsx) 
