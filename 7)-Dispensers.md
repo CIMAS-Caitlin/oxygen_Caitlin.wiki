@@ -23,4 +23,4 @@ buoyancy correction = 1.00105
 
 **C. Vol (20C)** = (Vol (@RT))(1 + 0.00001(20 – (temperature)))
   
-[Flask Volume Calibration Procedure](https://github.com/CIMAS-Caitlin/oxygen_Caitlin/blob/master/files/Flask_volume_calibration_procedure.pdf)
+[Dispenser Calibration Procedure](https://github.com/CIMAS-Caitlin/oxygen_Caitlin/blob/master/files/Dispenser_calibration.pdf)
