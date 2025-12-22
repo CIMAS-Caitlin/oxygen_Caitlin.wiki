@@ -23,3 +23,47 @@
 * Unplug everything.
 
 # AOML Amperometric Titration Unit Checklist 
+| Titrator Box Number | Firmware Version |
+| --- | --- |
+|  |  |
+
+| Visual Inspection Date | Condition | Initials | Notes |
+| --- | --- | --- | --- |
+|  |  |  |  |
+
+| Software Connection Test | Result | Initials | Notes |
+| --- | --- | --- | --- |
+|  |  |  |  |
+
+| Function Test Date | Result | Initials | Notes |
+| --- | --- | --- | --- |
+|  |  |  |  |
+| **Function** | **Result** |
+| Fill |  | 
+| Reset |  | 
+| Titrate |  | 
+
+| Resistor Test Date | Result | Initials | Notes |
+| --- | --- | --- | --- |
+|  |  |  |  |
+| **Resistance** | **Instrument Reading** |
+| 1 |  | 
+| 10 |  | 
+| 100 |  | 
+| 1k |  | 
+| 10k |  | 
+| 100k |  | 
+| 1M |  | 
+
+| Junk Sample Test Date | Result | Initials | Notes |
+| --- | --- | --- | --- |
+|  |  |  |  |
+
+| Standards Date | Value | Initials | Notes |
+| --- | --- | --- | --- |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
