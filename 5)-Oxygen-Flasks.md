@@ -1,37 +1,48 @@
 # Oxygen Flask Calibration Procedure 
 
-### CLEANING
-Wash each flask and stopper thoroughly in hot soapy water. Rinse with tap water, followed by distilled water. Be sure to rinse the outside as well as the inside of the flask. Once the flask has been cleaned. **DO NOT TOUCH IT WITH YOUR FINGERS.**
+## CLEANING
+Wash each flask and stopper thoroughly inside and outside with tap water x3 and then distilled water x3. Once clean, **DO NOT TOUCH THE FLASK WITH YOUR FINGERS – WEAR GLOVES**. 
 
-### WEIGHING
-**a. Pre-weighing procedure**     
-Turn the balance on. Be sure it is stable before proceeding. A balance that can be read to 1 milligram with a range of 300 grams is acceptable for this
-calibration work.
+## WEIGHING
+### A. Pre-weighing procedure    
+* Thermometers need to be within a ½ degree of each other. 
+* Ensure balance is on and stable. 
+     * The balance will need to have a range up to 300 grams and weigh to the thousandths place (1 milligram). 
+     * Ideally, each flask can be known to ±0.003 mL. 
+     * Use the METTLER TOLEDO CO2 lab’s analytical balance. 
 
-**b. Dry weighing**  
-Using the forceps, put the oxygen flask with its stopper on the pan and weigh. Record the weight as accurately as the balance permits.
+### B. Dry weighing (g)
+* While wearing gloves, place the flask with its stopper on onto the weigh pan and weigh. Allow the scale to stabilize and record the weight. 
+     * Weigh at least twice to confirm weight. 
+     * Record dry weight 
 
-**c. Wet weighing**  
-     1. Slowly fill the flask with distilled water which has been sitting for at least two hours.  
-     2. Replace the stopper.  
-     3. Check for trapped air bubbles in the flask.  
-     4. Pour off the distilled water which has been displaced, and carefully, but rapidly wipe off all excess water from around the stopper.  
-     5. Put the flask with its stopper on the balance pan and weigh. Record the weight as accurately as the balance permits.  
+### C. Wet weighing (g)
+* Have distilled water that has been sitting out for at least two hours. 
+* Rinse the stopper and the neck of the flask.
+* Pinch noodle, place at bottom of flask at an angle and slowly fill the flask with distilled water (overfill). 
+* Pinch tube to pull noodle out. 
+* Place the stopper onto the flask. Ensure there are no trapped bubbles in the flask. 
+* Pour off any excess water that was displaced by the stopper. Carefully, wipe excess water off the flask and around the stopper. 
+     * Use spatula and Kimwipes to get down around stopper in neck. 
+* While wearing gloves, place the flask and its stopper on the weigh pan and weigh. Allow the scale to stabilize and record the weight. 
+     * Weigh at least twice to confirm weight. 
+     * Record wet weight.
 
-**d. Temperature**  
-After weighing, remove the flask from the pan. Pull out the stopper and insert a thermometer. (After two minutes) read the temperature to one decimal.
+### D. Temperature (Celsius)
+* Remove the flask from the weigh pan. Insert a thermometer into the flask. Record the temperature to the tenths place (i.e. 22.7) after two minutes.
+     * Can also have a thermometer in a beaker of the same DI water next to setup and use that temperature. 
+     * Record temperature. 
 
 ### CALCULATIONS
-**a. Flask Volume**  
-     1. Subtract the two weights (c minus b from part 2) giving the weight of the water.  
-     2. Using the temperature, determine the correction factor interpolating to the nearest tenth of a degree.  
-
-[Oxygen Flask Calibration Procedure](files/oxygen_flask_calibration_procedure.pdf)  
+a. rw = 0.999842594 + 0.00006793952*(temperature) - 0.00000909529*(temperature)^2 + 0.0000001001685*(temperature)^3 - 0.000000001120083*(temperature)^4 + 0.000000000006536332*(temperature)^5
+b. Vol (@RT) = (buoyancy correction)*((filled weight) – (dry weight))/(rw) 
+buoyancy correction = 1.00105
+c. Vol (20C) = (Vol (@RT))*(1 + 0.00001*(20 – (temperature)))
+  
+  
 
 # Oxygen Flask Numbers and Volumes
 
 These documents must be in text file format to be read by the oxygen titration program.  
 
-[Green Crate Flask Numbers and Volumes](files/AOML_green_crate_flask_bottle_number_updated_2025.txt)   
 
-[Red Crate Flask Numbers and Volumes](files/AOML_red_crate_flask_bottle_number_updated_2025.txt)  
