@@ -34,10 +34,13 @@ Wash each flask and stopper thoroughly inside and outside with tap water x3 and 
      * Record temperature. 
 
 ### CALCULATIONS
-a. rw = 0.999842594 + 0.00006793952*(temperature) - 0.00000909529*(temperature)^2 + 0.0000001001685*(temperature)^3 - 0.000000001120083*(temperature)^4 + 0.000000000006536332*(temperature)^5
-b. Vol (@RT) = (buoyancy correction)*((filled weight) – (dry weight))/(rw) 
+**A. rw** = 0.999842594 + 0.00006793952(temperature) - 0.00000909529(temperature)^2 + 0.0000001001685(temperature)^3 - 0.000000001120083(temperature)^4 + 0.000000000006536332(temperature)^5
+
+**B. Vol (@RT)** = (buoyancy correction)((filled weight) – (dry weight))/(rw) 
+
 buoyancy correction = 1.00105
-c. Vol (20C) = (Vol (@RT))*(1 + 0.00001*(20 – (temperature)))
+
+**C. Vol (20C)** = (Vol (@RT))(1 + 0.00001(20 – (temperature)))
   
   
 
