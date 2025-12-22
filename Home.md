@@ -1,3 +1,3 @@
 # Welcome to the oxygen titration wiki!
 
-Here you can find documentation for supplies, flask calibration, chemical recipes, sample collection, amperometric oxygen titration setup and standard operating procedure, and additional references. 
+Here you can find documentation for amperometric oxygen titration setup and standard operating procedure, sample collection, supplies, reagent recipes, titrator maintenance, flask/burette/dispenser calibration, and additional references. 
