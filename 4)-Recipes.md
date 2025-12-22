@@ -30,4 +30,14 @@ Thiosulfate solution should be prepared 12-24 hrs before standardizing. Some bel
 ### Concentration:
 For a concentration of ~0.14 M make 17.5 g thiosulfate pentahydrate/0.5 L of DIW.
 ## E. _Potassium iodate (0.00167 M or 0.0100 N)_ (stable 18 months – 3 years if stored out of direct sunlight, room temp, dry, well-ventilated – info from Osil email exchange)
+# Filtering
+## Supplies
+* GF/F 47 mm glass microfiber filters 
+* Pump 
+* 1 L Erlenmeyer flask with spout on side 
+* Tube 
+* Filter cup 
+* 500 mL beaker (waste) 
+
+Set up filter system. Ensure tubing isn’t suctioning in on itself from a too strong vacuum pressure. If it is, adjust gauge. Filter a small amount so you can use that to rinse the flask with the reagent and dispose of that amount of reagent (repeat 3 times). Change filter. Add 100 – 150 mL of reagent into amber filter cup and allow it to filter. Change filters once it clogs up (normally around every 150 mL). Once filter has been used for one reagent, rinse it thoroughly to ensure no remnants are left when filtering the next reagent. Do this by running tap water through amber container and where filter sits and into flask (same set up but without white filter and not attached to vacuum). Rinse with DIW (repeat 3 times). Reagents do not need to be filtered the day they are made. 
 
