@@ -27,7 +27,14 @@
 [Protector STEP file](https://github.com/CIMAS-Caitlin/oxygen_Caitlin/blob/master/files/O2_protector-Body.step)
 ## Syringe Holder 
 ### FCStd
+[Syringe Holder](https://github.com/CIMAS-Caitlin/oxygen_Caitlin/blob/master/files/O2_SyringeHolder.FCStd)
+
+
+[Syringe Holder Technical Drawing](https://github.com/CIMAS-Caitlin/oxygen_Caitlin/blob/master/files/O2_SyringeHolder_technical_drawing.FCStd)
 ### STEP
+
+
+[Syringe Holder STEP file](https://github.com/CIMAS-Caitlin/oxygen_Caitlin/blob/master/files/O2_SyringeHolder-Body.step)
 ## Top 1
 ### FCStd
 ### STEP
