@@ -17,7 +17,14 @@
 [Base Plate STEP file 2](https://github.com/CIMAS-Caitlin/oxygen_Caitlin/blob/master/files/O2_base_plate_version4-connector_stirplatePad006.step)
 ## Protector
 ### FCStd
+[Protector](https://github.com/CIMAS-Caitlin/oxygen_Caitlin/blob/master/files/O2_protector.FCStd)
+
+
+[Protector Technical Drawing](https://github.com/CIMAS-Caitlin/oxygen_Caitlin/blob/master/files/O2_protector_technical_drawing.FCStd)
 ### STEP
+
+
+[Protector STEP file](https://github.com/CIMAS-Caitlin/oxygen_Caitlin/blob/master/files/O2_protector-Body.step)
 ## Syringe Holder 
 ### FCStd
 ### STEP
