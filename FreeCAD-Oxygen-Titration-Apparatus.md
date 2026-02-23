@@ -40,6 +40,99 @@ this piece passes through the pole and sits on top of the Electrode Holder rest;
 ### Bolt Nut: 
 this piece has a recessed hole that allows an 8-32 screw to pass through and sit in the piece; there is another recessed hole on the opposite side from a nut to hold the screw in place; the screw from then screws into the Electrode Holder rest to secure the Electrode Holder rest to the pole
 
+## Print Orientations 
+recommend enabling default tree (auto) support with a threshold angle of 30 for each piece
+
+### Base Plate: 
+the rectangular piece is printed with it's long and thin side on the printing plate so that the slotted hole and small rectangular pieces are vertical; the other piece is printed so that the slotted hole is facing straight up 
+
+	World coordinates	X		Y		Z
+
+	Rotate (relative)	0.00    0.00    0.00
+
+	Rotate (absolute)	90.00   0.00    0.00
+
+### Protector: 
+flat square piece flat on printing plate with recessed holes facing up
+
+	World coordinates	X		Y		Z
+
+	Rotate (relative)	0.00    0.00    0.00
+
+	Rotate (absolute)	0.00    0.00    0.00 
+
+### Syringe Holder: 
+flat square piece flat on printing plate
+
+	World coordinates	X		Y		Z
+
+	Rotate (relative)	0.00    0.00    0.00
+
+	Rotate (absolute)	0.00    0.00    0.00
+
+### Top 1: 
+thickest and longest side on printing plate
+
+	World coordinates	X		Y		Z
+
+	Rotate (relative)	0.00    0.00    0.00
+
+	Rotate (absolute)	0.00    0.00    0.00
+
+### Top 2: 
+thickest and longest side on printing plate with recessed partial cylinder facing up
+
+	World coordinates	X		Y		Z
+
+	Rotate (relative)	0.00    0.00    0.00
+
+	Rotate (absolute)	0.00    0.00    0.00
+
+### Tubing Valve: 
+flat on printing plate
+
+	World coordinates	X		Y		Z
+
+	Rotate (relative)	0.00    0.00    0.00
+
+	Rotate (absolute)	0.00    0.00    0.00 
+
+### Pole Holder: 
+fully flat side on printing plate with hole running vertically 
+
+	World coordinates	X		Y		Z
+
+	Rotate (relative)	0.00    0.00    0.00
+
+	Rotate (absolute)	0.00    0.00    0.00 
+
+### Electrode Holder Rest: 
+flat side of cylinder on printing plate with four groves facing up
+
+	World coordinates	X		Y		Z
+
+	Rotate (relative)	0.00    0.00    0.00
+
+	Rotate (absolute)	180.00  0.00    0.00 
+
+### Electrode Holder: 
+triangular side that fits into four groves on Electrode Holder on printing plate and recessed hole for electrode facing up
+
+	World coordinates	X		Y		Z
+
+	Rotate (relative)	0.00    0.00    0.00
+
+	Rotate (absolute)	90.00   0.00    0.00 
+
+### Bolt Nut: 
+flat side of cylinder on printing plate with either recessed hole facing down 
+
+	World coordinates	X		Y		Z
+
+	Rotate (relative)	0.00    0.00    0.00
+
+	Rotate (absolute)	0.00    0.00    0.00 
+
 
 # Oxygen Titration Apparatus
 ## Base Plate 
