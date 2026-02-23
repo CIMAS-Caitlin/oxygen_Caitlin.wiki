@@ -49,7 +49,15 @@
 [Top 1 STEP file](https://github.com/CIMAS-Caitlin/oxygen_Caitlin/blob/master/files/O2_top_1_version2-Body.step)
 ## Top 2 
 ### FCStd
+
+[Top 2](https://github.com/CIMAS-Caitlin/oxygen_Caitlin/blob/master/files/O2_Top_2.FCStd)
+
+
+[Top 2 Technical Drawing](https://github.com/CIMAS-Caitlin/oxygen_Caitlin/blob/master/files/O2_Top_2_technical_drawing_correct.FCStd)
 ### STEP
+
+
+[Top 2 STEP file](https://github.com/CIMAS-Caitlin/oxygen_Caitlin/blob/master/files/O2_top_2-Body.step)
 # Oxygen Titration Connector Pieces 
 ## Tubing Valve 
 ### FCStd
