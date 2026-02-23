@@ -72,7 +72,13 @@
 [Tubing Valve STEP file](https://github.com/CIMAS-Caitlin/oxygen_Caitlin/blob/master/files/O2_tubing_valve-Body.step)
 ## Pole Holder 
 ### FCStd
+[Pole Holder](https://github.com/CIMAS-Caitlin/oxygen_Caitlin/blob/master/files/O2_PoleHolder_version2.FCStd)
+
+
+[Pole Holder Technical Drawing](https://github.com/CIMAS-Caitlin/oxygen_Caitlin/blob/master/files/O2_PoleHolder_version2_technical_drawing.FCStd)
 ### STEP
+
+[Pole Holder STEP file](https://github.com/CIMAS-Caitlin/oxygen_Caitlin/blob/master/files/O2_PoleHolder_version2-Body.step)
 ## Electrode Holder Rest
 ### FCStd
 ### STEP
