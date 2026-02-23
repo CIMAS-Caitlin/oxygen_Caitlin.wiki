@@ -1,6 +1,7 @@
 # Oxygen Titration Apparatus
 ## Base Plate 
 ### FCStd
+[Base Plate](https://github.com/CIMAS-Caitlin/oxygen_Caitlin/blob/master/files/O2_base_plate_version4.FCStd)
 ### STEP
 ## Protector
 ### FCStd
