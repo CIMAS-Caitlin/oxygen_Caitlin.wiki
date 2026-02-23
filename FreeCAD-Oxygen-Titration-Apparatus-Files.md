@@ -62,7 +62,14 @@
 # Oxygen Titration Connector Pieces 
 ## Tubing Valve 
 ### FCStd
+[Tubing Valve](https://github.com/CIMAS-Caitlin/oxygen_Caitlin/blob/master/files/O2_tubing_valve.FCStd)
+
+
+[Tubing Valve Technical Drawing](https://github.com/CIMAS-Caitlin/oxygen_Caitlin/blob/master/files/O2_tubing_valve_technical_drawing.FCStd)
 ### STEP
+
+
+[Tubing Valve STEP file](https://github.com/CIMAS-Caitlin/oxygen_Caitlin/blob/master/files/O2_tubing_valve-Body.step)
 ## Pole Holder 
 ### FCStd
 ### STEP
