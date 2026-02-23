@@ -20,7 +20,7 @@
 [Protector](https://github.com/CIMAS-Caitlin/oxygen_Caitlin/blob/master/files/O2_protector.FCStd)
 
 
-[Protector Technical Drawing](https://github.com/CIMAS-Caitlin/oxygen_Caitlin/blob/master/files/O2_protector_technical drawing.FCStd)
+[Protector Technical Drawing](https://github.com/CIMAS-Caitlin/oxygen_Caitlin/blob/master/files/O2_protector_technical_drawing.FCStd)
 ### STEP
 
 
