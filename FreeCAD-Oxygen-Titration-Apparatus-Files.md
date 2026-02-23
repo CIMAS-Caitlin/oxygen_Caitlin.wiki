@@ -37,7 +37,14 @@
 [Syringe Holder STEP file](https://github.com/CIMAS-Caitlin/oxygen_Caitlin/blob/master/files/O2_SyringeHolder-Body.step)
 ## Top 1
 ### FCStd
+[Top 1](https://github.com/CIMAS-Caitlin/oxygen_Caitlin/blob/master/files/O2_Top_1_version2.FCStd)
+
+
+[Top 1 Technical Drawing](https://github.com/CIMAS-Caitlin/oxygen_Caitlin/blob/master/files/O2_Top_1_version2_technical_drawing.FCStd)
 ### STEP
+
+
+[Top 1 STEP file](https://github.com/CIMAS-Caitlin/oxygen_Caitlin/blob/master/files/O2_top_1_version2-Body.step)
 ## Top 2 
 ### FCStd
 ### STEP
