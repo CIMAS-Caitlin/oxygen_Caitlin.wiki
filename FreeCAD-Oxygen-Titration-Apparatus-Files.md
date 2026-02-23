@@ -101,4 +101,11 @@
 [Electrode Holder STEP file](https://github.com/CIMAS-Caitlin/oxygen_Caitlin/blob/master/files/O2_ElectrodeHolder_version8-Body.step)
 ## Bolt Nut 
 ### FCStd
+[Bolt Nut](https://github.com/CIMAS-Caitlin/oxygen_Caitlin/blob/master/files/O2_bolt_nut.FCStd)
+
+
+[Bolt Nut Technical Drawing](https://github.com/CIMAS-Caitlin/oxygen_Caitlin/blob/master/files/O2_bolt_nut_technical_drawing.FCStd)
 ### STEP
+
+
+[Bolt Nut STEP file](https://github.com/CIMAS-Caitlin/oxygen_Caitlin/blob/master/files/O2_bolt_nut.step)
