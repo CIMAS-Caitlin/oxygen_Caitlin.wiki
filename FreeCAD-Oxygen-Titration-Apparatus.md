@@ -133,6 +133,7 @@ flat side of cylinder on printing plate with either recessed hole facing down
 
 	Rotate (absolute)	0.00    0.00    0.00 
 
+[README](https://github.com/CIMAS-Caitlin/oxygen_Caitlin/blob/master/files/readme_updated.txt)
 
 # Oxygen Titration Apparatus
 ## Base Plate 
